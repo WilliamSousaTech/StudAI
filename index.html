@@ -1,1 +1,78 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PC-MA TRAINER</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="style.css"></head><body><header><b>PC-MA <span>TRAINER</span></b><small>OFICIAL INVESTIGADOR • CEBRASPE • 06/12/2026</small></header><main><section class="stats"><div><small>Domínio</small><strong id="dominio">0%</strong></div><div><small>Respondidas</small><strong id="respondidas">0</strong></div><div><small>Aproveitamento</small><strong id="aproveitamento">0%</strong></div><div><small>Dias até a prova</small><strong id="dias">—</strong></div></section><section class="grid"><div class="card"><h1>Material de estudo</h1><p>Cole somente texto. O sistema entende o conteúdo antes de criar as questões.</p><textarea id="material" placeholder="Cole aqui sua aula, lei, resumo ou conteúdo do edital..."></textarea><button id="analisar">Entender material</button><button class="secondary" id="salvar">Salvar</button><div id="analise"></div></div><div class="card"><h2>Modos de treino</h2><p>A prova objetiva do Oficial Investigador tem 100 questões, 5 alternativas e uma única correta.</p><div class="modes"><button data-mode="treino">🎯 Treino adaptativo</button><button data-mode="simulado">📝 Simulado PC-MA</button><button data-mode="rapido">⚡ Quiz rápido</button><button data-mode="erros">📕 Revisão de erros</button><button data-mode="flashcards">🧠 Flashcards</button><button data-mode="desafio">🔥 Desafio difícil</button></div><label>Questões por lote: <output id="qv">20</output><input id="qtd" type="range" min="5" max="30" value="20"></label></div></section><section class="grid lower"><div class="card"><div class="row"><div><h2 id="titulo">Questões</h2><small id="prog">Nenhum treino iniciado.</small></div><button id="next" class="hidden">Próxima</button></div><div id="questoes"><div class="empty">Cole o conteúdo e comece.</div></div></div><div><div class="card"><h2>📊 Desempenho</h2><div id="materias"></div></div><div class="card"><h2>📕 Erros prioritários</h2><div id="erros"></div></div></div></section></main><footer>Projeto educacional. Confirme sempre o edital oficial.</footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PC-MA TRAINER</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>PC-MA <span>TRAINER</span></b
+      ><small>OFICIAL INVESTIGADOR • CEBRASPE • 06/12/2026</small>
+    </header>
+    <main>
+      <section class="stats">
+        <div><small>Domínio</small><strong id="dominio">0%</strong></div>
+        <div><small>Respondidas</small><strong id="respondidas">0</strong></div>
+        <div><small>Aproveitamento</small><strong id="aproveitamento">0%</strong></div>
+        <div><small>Dias até a prova</small><strong id="dias">—</strong></div>
+      </section>
+      <section class="grid">
+        <div class="card">
+          <h1>Material de estudo</h1>
+          <p>Cole somente texto. O sistema entende o conteúdo antes de criar as questões.</p>
+          <textarea
+            id="material"
+            placeholder="Cole aqui sua aula, lei, resumo ou conteúdo do edital..."
+          ></textarea
+          ><button id="analisar">Entender material</button
+          ><button class="secondary" id="salvar">Salvar</button>
+          <div id="analise"></div>
+        </div>
+        <div class="card">
+          <h2>Modos de treino</h2>
+          <p>
+            A prova objetiva do Oficial Investigador tem 100 questões, 5 alternativas e uma única correta.
+          </p>
+          <div class="modes">
+            <button data-mode="treino">🎯 Treino adaptativo</button
+            ><button data-mode="simulado">📝 Simulado PC-MA</button
+            ><button data-mode="rapido">⚡ Quiz rápido</button
+            ><button data-mode="erros">📕 Revisão de erros</button
+            ><button data-mode="flashcards">🧠 Flashcards</button
+            ><button data-mode="desafio">🔥 Desafio difícil</button>
+          </div>
+          <label
+            >Questões por lote: <output id="qv">20</output
+            ><input id="qtd" type="range" min="5" max="30" value="20"
+          /></label>
+        </div>
+      </section>
+      <section class="grid lower">
+        <div class="card">
+          <div class="row">
+            <div>
+              <h2 id="titulo">Questões</h2>
+              <small id="prog">Nenhum treino iniciado.</small>
+            </div>
+            <button id="next" class="hidden">Próxima</button>
+          </div>
+          <div id="questoes"><div class="empty">Cole o conteúdo e comece.</div></div>
+        </div>
+        <div>
+          <div class="card">
+            <h2>📊 Desempenho</h2>
+            <div id="materias"></div>
+          </div>
+          <div class="card">
+            <h2>📕 Erros prioritários</h2>
+            <div id="erros"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>Projeto educacional. Confirme sempre o edital oficial.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
